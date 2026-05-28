@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <!-- 基本設定 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人自我介紹 - 個人品牌官網</title>
+    
+    <!-- 引入樣式表 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== 導覽列 ==================== -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <!-- 網站 Logo/名字 -->
+                <div class="logo">
+                    <h1>My Portfolio</h1>
+                </div>
+                
+                <!-- 導覽菜單 -->
+                <nav class="nav-menu">
+                    <a href="#home" class="nav-link">首頁</a>
+                    <a href="#about" class="nav-link">關於我</a>
+                    <a href="#services" class="nav-link">特色</a>
+                    <a href="#contact" class="nav-link">聯絡</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== Hero 主視覺區 ==================== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- 標題 -->
+                <h2 class="hero-title">你好，我是 <span class="highlight">[Your Name]</span></h2>
+                
+                <!-- 簡短介紹 -->
+                <p class="hero-subtitle">
+                    專注於創意設計與高效能網頁開發。
+                </p>
+                
+                <!-- 行動按鈕 -->
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-lg">立即合作</a>
+                    <a href="#about" class="btn btn-secondary">了解更多</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 關於我區 ==================== -->
+    <section id="about" class="about">
+        <div class="container">
+            <!-- 區塊標題 -->
+            <div class="section-header">
+                <h2>關於我</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <!-- 關於我內容 -->
+            <div class="about-content">
+                <p>
+                    我叫 [Your Name]，來自台灣。我是一位充滿熱情的網頁設計師和前端開發者。
+                    過去三年來，我致力於創建美觀且使用者友好的數位產品。
+                </p>
+                <p>
+                    我擅長使用 HTML、CSS 和 JavaScript，也熱愛學習最新的前端技術。
+                    我相信每個專案都是一個學習的機會，也期待與大家協作，共同創造優質的作品。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 特色/服務區 ==================== -->
+    <section id="services" class="services">
+        <div class="container">
+            <!-- 區塊標題 -->
+            <div class="section-header">
+                <h2>我的特色</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <!-- 服務卡片容器 -->
+            <div class="cards-grid">
+                <!-- 卡片 1 -->
+                <article class="card">
+                    <div class="card-icon">🎨</div>
+                    <h3>UI/UX 設計</h3>
+                    <p>
+                        專精於創意設計和使用者體驗。
+                        我設計的介面既美觀又易於使用，
+                        讓用戶享受愉快的使用體驗。
+                    </p>
+                </article>
+
+                <!-- 卡片 2 -->
+                <article class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>前端開發</h3>
+                    <p>
+                        熟悉 HTML、CSS、JavaScript 和現代框架。
+                        我能將設計稿轉化為響應式、
+                        高效能的網頁應用程式。
+                    </p>
+                </article>
+
+                <!-- 卡片 3 -->
+                <article class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3>專案管理</h3>
+                    <p>
+                        具有團隊合作和專案溝通的經驗。
+                        我能有效地管理時間，確保項目
+                        按時、高質量地完成。
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 聯絡表單區 ==================== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <!-- 區塊標題 -->
+            <div class="section-header">
+                <h2>聯絡我</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <!-- 聯絡資訊 -->
+            <div class="contact-info">
+                <div class="info-item">
+                    <span class="info-label">📧 信箱：</span>
+                    <a href="mailto:your.email@example.com">your.email@example.com</a>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">📱 電話：</span>
+                    <a href="tel:+886912345678">+886-9-1234-5678</a>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">📍 位置：</span>
+                    <p>台灣，台北市</p>
+                </div>
+            </div>
+
+            <!-- 簡單聯絡表單 -->
+            <form id="contactForm" class="contact-form">
+                <!-- 名字欄位 -->
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        required
+                        placeholder="請輸入你的名字"
+                    >
+                </div>
+
+                <!-- 信箱欄位 -->
+                <div class="form-group">
+                    <label for="email">信箱</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        required
+                        placeholder="請輸入你的信箱"
+                    >
+                </div>
+
+                <!-- 訊息欄位 -->
+                <div class="form-group">
+                    <label for="message">訊息</label>
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        rows="5"
+                        required
+                        placeholder="請輸入你的訊息"
+                    ></textarea>
+                </div>
+
+                <!-- 提交按鈕 -->
+                <button type="submit" class="btn">傳送訊息</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== 頁尾 ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- 聯絡資訊摘要 -->
+                <div class="footer-info">
+                    <h4>聯絡資訊</h4>
+                    <p>Email: your.email@example.com</p>
+                    <p>Tel: +886-9-1234-5678</p>
+                </div>
+
+                <!-- 社交媒體連結 -->
+                <div class="copyright">
+                    <h4>追蹤我</h4>
+
+                    <div class="info-item">
+                        <a href="https://github.com" target="_blank" title="GitHub">GitHub </a>
+                        
+                        <a href="https://linkedin.com" target="_blank" title="LinkedIn">LinkedIn </a>
+
+                        <a href="https://instagram.com" target="_blank" title="Instagram">Instagram</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="divider"></div>
+            
+            <p class="copyright">&copy; 2024 [Your Name]. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 引入 JavaScript 檔案 -->
+    <script src="script.js"></script>
+</body>
+</html>
